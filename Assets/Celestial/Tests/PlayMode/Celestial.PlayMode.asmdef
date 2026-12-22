@@ -1,0 +1,14 @@
+{
+    "name": "Celestial.PlayMode",
+    "rootNamespace": "Celestial",
+    "references": [
+        "Celestial",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "autoReferenced": false
+}

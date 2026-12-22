@@ -1,0 +1,9 @@
+{
+    "name": "Celestial",
+    "rootNamespace": "Celestial",
+    "references": [
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": []
+}

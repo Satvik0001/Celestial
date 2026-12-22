@@ -1,0 +1,12 @@
+{
+    "name": "Celestial.Editor",
+    "rootNamespace": "Celestial",
+    "references": [
+        "Celestial",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ]
+}

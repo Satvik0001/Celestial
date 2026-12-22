@@ -1,0 +1,17 @@
+{
+    "name": "Celestial.EditMode",
+    "rootNamespace": "Celestial",
+    "references": [
+        "Celestial",
+        "Celestial.Editor",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "autoReferenced": false
+}
